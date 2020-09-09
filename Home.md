@@ -1,4 +1,4 @@
-Welcome to the riscv-platform-specs wiki
+**Welcome to the riscv-platform-specs wiki**
 
 The Operating System Platform Specification (OSPS) Task Group will create and maintain specifications to standardize the interface between hardware platforms and operating systems.
 
