@@ -2,4 +2,5 @@
 
 The Operating System Platform Specification (OSPS) Task Group will create and maintain specifications to standardize the interface between hardware platforms and operating systems.
 
-Meetings agendas and minutes are kept here, along with any additional discussion.
+Meetings agendas and minutes are kept here, along with any additional discussion:
+* [10 Sep 2020](https://github.com/riscv/riscv-platform-specs/wiki/Working-Group-Meeting:-10-Sep-2020)
