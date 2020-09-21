@@ -11,7 +11,8 @@ Today's Topics
 1. SBI PMU extension
 1. SBI Reset extension
 1. Close on rename to OSPS
-1. Proposed scope/charter [1]
+1. Close on proposed scope/charter [1]
+1. PR#3: Housekeeping (first reading)
 
 Open Floor
 ----------
