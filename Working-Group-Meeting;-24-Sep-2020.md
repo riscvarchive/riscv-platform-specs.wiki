@@ -4,7 +4,7 @@ Platform Spec Task Group Agenda: 24 Sep 2020
 
 Old Business
 ------------
-1. Anything?
+1. github master -> main (riscv/riscv-platform-specs)
 
 Today's Topics
 --------------
