@@ -11,6 +11,8 @@ Old Business
 ------------
 1. Rename to OSPS (revisit)
 2. Proposed scope/charter (revisit)
+   - Get Linux for 64-bit written down first
+   - Document where we are first, then improve over time
 
 
 Today's Topics
