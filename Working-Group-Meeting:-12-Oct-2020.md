@@ -1,6 +1,7 @@
 # Platform Spec Task Group Agenda: 12 Oct 2020
 
 ## Meeting Info: weekly on Mondays (09:00 PST, 16:00 UTC)
+Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
 
 ## Topics
 * Meetings now weekly, see https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal (closed)
