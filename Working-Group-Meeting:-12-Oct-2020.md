@@ -5,7 +5,9 @@ Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
 
 ## Topics
 * Meetings now weekly, see https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal (closed)
-* Rename task group: based on discussion, will use "Platform Spec Task Group" here on out (closed)
+* Rename task group: based on discussion, "Platform Spec Tech Subcommittee" seems reasonable; based on the
+  idea that we are now discussing profiles, too, "Profiles and Platform Technical Subcommittee" (P2TS) now
+  seems a better fit (revisit)
 * Proposed scope/charter (revisit)
     * There has been a significant rewrite
     * Defining profiles (see into proposal)
@@ -22,6 +24,9 @@ Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
     * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/282
 * Proposal: Introduction to spec (new)
     * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/290
+* Proposal: basic asciidoc cleanup (new)
+    * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/298
+    * PR: https://github.com/riscv/riscv-platform-specs/pull/7
 
 ## Open Floor
 
