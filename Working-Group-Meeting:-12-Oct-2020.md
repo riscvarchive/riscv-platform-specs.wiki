@@ -10,7 +10,7 @@ Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
   seems a better fit (revisit)
 * Proposed scope/charter (revisit)
     * There has been a significant rewrite
-    * Defining profiles (see into proposal)
+    * Defining profiles (see intro proposal)
     * https://github.com/riscv/riscv-platform-specs/wiki/Draft-Charter
     * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/280
 * SBI PMU extension (revisit)
