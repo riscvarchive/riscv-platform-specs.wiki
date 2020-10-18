@@ -24,7 +24,8 @@ Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
     * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/274
 * Proposal: Introduction to spec (new)
     * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/290
-* Proposal: Add RustSBI into 'SBI Implementation IDs' list
+* Proposal: Add RustSBI into 'SBI Implementation IDs' list (new)
+    * discussion: https://lists.riscv.org/g/tech-unixplatformspec/message/338
 
 ## Open Floor
 
