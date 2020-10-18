@@ -1,11 +1,11 @@
-# Platform Specification Task Group
+# Profiles and Platform Specification Technical Subcommittee
 
 ## Short Form
-The Platform Specification Task Group will create and maintain a specification standardizing the interface between
+The Profiles and Platform Specification Technical Subcommittee will create and maintain a specification standardizing the interface between
 hardware platforms and operating systems.
 
 ## Charter
-The Platform Specification Task Group will create and maintain a specification detailing the contract
+The Profiles and Platform Specification Technical Subcommittee (P2TS) will create and maintain a specification detailing the contract
 between hardware, firmware, and operating systems, so that platform providers know what is needed for
 operating systems or other software to run on their hardware, and operating system providers and software
 developers know what to expect of the hardware and firmware.
