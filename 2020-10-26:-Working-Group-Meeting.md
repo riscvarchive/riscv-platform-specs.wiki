@@ -1,4 +1,4 @@
-# Profiles and Platform Spec Technical Subcommittee (P2TS) Agenda: 19 Oct 2020
+# Profiles and Platform Spec Technical Subcommittee (P2TS) Agenda: 26 Oct 2020
 
 ## Meeting Info: weekly on Mondays (09:00 PST, 16:00 UTC)
 Details: https://sites.google.com/a/riscv.org/risc-v-staff/home/tech-groups-cal
