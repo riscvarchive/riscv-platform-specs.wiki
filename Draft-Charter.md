@@ -5,23 +5,29 @@ The Profiles and Platform Specification Technical Subcommittee will create and m
 hardware platforms and operating systems.
 
 ## Charter
-The Profiles and Platform Specification Technical Subcommittee (P2TS) will create and maintain a specification detailing the contract
-between hardware, firmware, and operating systems, so that platform providers know what is needed for
-operating systems or other software to run on their hardware, and operating system providers and software
-developers know what to expect of the hardware and firmware.
+The Profiles and Platform Specification Technical Subcommittee (P2TS) will create and maintain a specification
+detailing the contract between hardware, firmware, and operating systems, so that equipment manufacturers know what
+is needed for operating systems or other software to run on their hardware, and operating system providers and
+software developers know what to expect of the hardware and firmware.
 
-In order to describe this contract, the specification will first define the notion of a _profile_.  A profile in
-brief is a specific set of interfaces between hardware and firmware, firmware and operating systems, and operating
-systems and the end user.  When a platform is said to support a given profile, it has correctly implemented the set
-of interfaces specific to that profile.
+In order to describe this contract, the specification will define two distinct notions: a _profile_, and a _platform_.
 
-The platform specification will then in turn detail the interfaces used by the profiles being defined.  The goal
-will be to describe them in sufficient detail that platform providers and software developers will know what to build.
+A _profile_ defines the ISA and basic features necessary to support a targeted market, such as the server market
+or the embedded computer space.
+
+A _platform_ is a complete system.  It is the sum of the physical components (SoCs, ports, and so on), plus a specific set
+of interfaces between hardware and firmware, firmware and operating systems, operating systems and the end user, all built
+to implement a specific _profile_.  When a manufacturer is said to provide a given platform, they have correctly implemented
+the hardware, the set of interfaces, and the profile, specific to that platform.
+
+The specification will then in turn provide the requirements that must be met for all of the elements that make up the platforms
+being defined.  The goal will be to describe the requirements in sufficient detail that equipment manufacturers and software
+developers will know what to build.
 
 ## Short-Term Goals
 * Provide a clear description of profiles.
-* Define a profile for Linux-based 64-bit platforms.
-* Define the interfaces for the Linux profile, and detail what is needed.  Topics would include
+* Define a Linux-based 64-bit platform.
+* Define the elements of the Linux platform, and detail what is needed.  Topics would include
   items such as:
     * ISA requirements
     * Hardware components
@@ -32,20 +38,19 @@ will be to describe them in sufficient detail that platform providers and softwa
 * Produce a draft for consideration by the TSC within the next six months.
 
 ## Long-Term Goals
-* Define additional profiles that cover use cases such as these:
-    * General purpose computing, where hardware and software can both change,
-      and configurations are highly variable.
-    * Appliance computing, where hardware configuration does not change, but
-      software will.
-    * Special purpose computing, where hardware and software typically do not
-      change once shipped.
-* For each new profile, detail the interfaces needed.
+* Define additional or expand existing platform definitions that cover these use cases, if
+  needed:
+    * General purpose computing for mobile devices, laptops, desktops, and servers, that use
+      other rich operating systems.
+    * Special purpose computing for devices where an operating system may or may not be
+      needed, and the device is designed to meet a specific need.
+* For each new platform, detail the elements required.
 * Iterative improvement in functionality required.
 * Identify of additional use cases to explore.
 * Identify areas for improvements or additions to the ISA.
 
 ## History
 * Charter proposed: 10 Sep 2020
-* Charter revised: 5 Oct 2020
+* Charter revised: 13 Nov 2020
 * Charter approved: TBD
 
