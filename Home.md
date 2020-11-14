@@ -9,6 +9,7 @@ of items that probably need to be addressed in the OSPS at some point.
 
 Meetings agendas and minutes are kept here, along with any additional discussion:
 * 2020 meetings
+    * [16 Nov 2020](https://github.com/riscv/riscv-platform-specs/wiki/2020.11.16:-Working-Group-Meeting)
     * [9 Nov 2020](https://github.com/riscv/riscv-platform-specs/wiki/2020.11.09:-Working-Group-Meeting)
     * [2 Nov 2020](https://github.com/riscv/riscv-platform-specs/wiki/2020.11.02:-Working-Group-Meeting)
     * [26 Oct 2020](https://github.com/riscv/riscv-platform-specs/wiki/2020.10.26:-Working-Group-Meeting)
