@@ -13,7 +13,7 @@ software developers know what to expect of the hardware and firmware.
 In order to describe this contract, the specification will define two distinct notions: a _profile_, and a _platform_.
 
 A _profile_ defines the ISA and basic features necessary to support a targeted market, such as the server market
-or the embedded computer space.
+or the embedded computer space -- the 'A' (Application) or 'M' (Microcontroller) profiles, respectively.
 
 A _platform_ is a complete system.  It is the sum of the physical components (SoCs, ports, and so on), plus a specific set
 of interfaces between hardware and firmware, firmware and operating systems, operating systems and the end user, all built
