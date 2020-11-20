@@ -1,11 +1,11 @@
-# Profiles and Platform Specification Technical Subcommittee
+# Platforms Horizontal Subcommittee (PHSC)
 
 ## Short Form
-The Profiles and Platform Specification Technical Subcommittee will create and maintain a specification standardizing the interface between
+The Platforms Horizontal Subcommittee will create and maintain a specification standardizing the interface between
 hardware platforms and operating systems.
 
 ## Charter
-The Profiles and Platform Specification Technical Subcommittee (P2TS) will create and maintain a specification
+The Platforms Horizontal Subcommittee (PHSC) will create and maintain a specification
 detailing the contract between hardware, firmware, and operating systems, so that equipment manufacturers know what
 is needed for operating systems or other software to run on their hardware, and operating system providers and
 software developers know what to expect of the hardware and firmware.
@@ -51,6 +51,6 @@ developers will know what to build.
 
 ## History
 * Charter proposed: 10 Sep 2020
-* Charter revised: 13 Nov 2020
+* Charter revised: 20 Nov 2020
 * Charter approved: TBD
 
