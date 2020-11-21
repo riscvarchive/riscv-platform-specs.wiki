@@ -1,11 +1,11 @@
-# Platforms Horizontal Subcommittee (PHSC)
+# Profiles and Platforms Horizontal Subcommittee (P2HSC)
 
 ## Short Form
-The Platforms Horizontal Subcommittee will create and maintain a specification standardizing the interface between
+The Profiles and Platforms Horizontal Subcommittee will create and maintain a specification standardizing the interface between
 hardware platforms and operating systems.
 
 ## Charter
-The Platforms Horizontal Subcommittee (PHSC) will create and maintain a specification
+The Profiles and Platforms Horizontal Subcommittee (P2HSC) will create and maintain a specification
 detailing the contract between hardware, firmware, and operating systems, so that equipment manufacturers know what
 is needed for operating systems or other software to run on their hardware, and operating system providers and
 software developers know what to expect of the hardware and firmware.
