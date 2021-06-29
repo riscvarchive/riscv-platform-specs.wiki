@@ -19,6 +19,7 @@ Meetings agendas and minutes are kept here, along with any additional discussion
     * [17 May 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.05.17:-Working-Group-Meeting)
     * [4 June 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.06.04:-Working-Group-Meeting)
     * [14 June 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.06.14:-Working-Group-Meeting)
+    * [28 June 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.06.28:-Working-Group-Meeting)
 
 * 2020 meetings
     * [14 Dec 2020](https://github.com/riscv/riscv-platform-specs/wiki/2020.12.14:-Working-Group-Meeting)
