@@ -8,6 +8,9 @@ We also keep a [TODO](https://github.com/riscv/riscv-platform-specs/wiki/TODO) l
 of items that probably need to be addressed in the OSPS at some point.
 
 Meetings agendas and minutes are kept here, along with any additional discussion:
+* 2022 meetings
+    * [10 Jan 2022](https://github.com/riscv/riscv-platform-specs/wiki/2022.01.10:-Working-Group-Meeting)
+
 * 2021 meetings
     * [11 Jan 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.01.11:-Working-Group-Meeting)
     * [22 Feb 2021](https://github.com/riscv/riscv-platform-specs/wiki/2021.02.22:-Working-Group-Meeting)
