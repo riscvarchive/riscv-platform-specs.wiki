@@ -1,6 +1,6 @@
 **Welcome to the riscv-platform-specs wiki**
 
-The Profiles and Platforms Technical Subcommittee (P2TS) will create and maintain specifications to standardize the interface between hardware platforms and rich operating systems.
+The Platforms Horizontal Subcommittee (Platform HSC) will create and maintain specifications to standardize the interface between hardware platforms and rich operating systems.
 
 The current version of the charter (not finalized yet) is [Draft P2TS Charter](https://github.com/riscv/riscv-platform-specs/wiki/Draft-Charter).
 
